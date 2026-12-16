@@ -1,0 +1,6 @@
+{
+  "name": "effort-optimizer",
+  "version": "1.0.0",
+  "description": "Haiku đề xuất mức effort phù hợp cho từng tin nhắn.",
+  "license": "MIT"
+}

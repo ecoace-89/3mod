@@ -1,0 +1,36 @@
+{
+  "name": "usage-mods",
+  "owner": {
+    "name": "usage-mods"
+  },
+  "metadata": {
+    "description": "Bộ mod tiết kiệm usage cho Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "read-router",
+      "source": "./plugins/read-router",
+      "description": "File/connector result lớn được Haiku đọc trước, Claude chỉ nhận ghi chú kèm số dòng."
+    },
+    {
+      "name": "subagent-router",
+      "source": "./plugins/subagent-router",
+      "description": "Chọn model phù hợp (Haiku/Sonnet/model chính) cho từng sub-agent."
+    },
+    {
+      "name": "effort-optimizer",
+      "source": "./plugins/effort-optimizer",
+      "description": "Haiku đề xuất mức effort phù hợp cho từng tin nhắn."
+    },
+    {
+      "name": "mods",
+      "source": "./plugins/mods",
+      "description": "/mods: bảng bật/tắt mọi mod đã cài."
+    },
+    {
+      "name": "savings",
+      "source": "./plugins/savings",
+      "description": "/savings: xem token và chi phí các mod đã tiết kiệm."
+    }
+  ]
+}
