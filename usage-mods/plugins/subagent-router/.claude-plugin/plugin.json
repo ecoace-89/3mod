@@ -1,0 +1,6 @@
+{
+  "name": "subagent-router",
+  "version": "1.0.0",
+  "description": "Chọn model phù hợp (Haiku/Sonnet/model chính) cho từng sub-agent.",
+  "license": "MIT"
+}

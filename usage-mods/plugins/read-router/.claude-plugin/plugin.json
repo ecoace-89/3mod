@@ -1,0 +1,6 @@
+{
+  "name": "read-router",
+  "version": "1.0.0",
+  "description": "File/connector result lớn được Haiku đọc trước, Claude chỉ nhận ghi chú kèm số dòng.",
+  "license": "MIT"
+}
